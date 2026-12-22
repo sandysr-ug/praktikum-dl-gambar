@@ -21,7 +21,7 @@ Notebook praktikum **Implementasi AI, Pertemuan 13**. *Convolutional Neural Netw
 > **Ingat:**
 > - Ctrl+S hanya menyimpan ke Google Drive, bukan ke GitHub.
 > - Biarkan fork Anda **Public** agar dosen dapat membukanya.
-> - Hasil Deep Learning bisa sedikit berbeda antara CPU dan GPU (biasanya kurang dari 1%). Hal ini wajar.
+> - Hasil CNN bisa berbeda antar-mesin. Pada percobaan awal, akurasinya sekitar 50–70% karena model baru berlatih sebentar. Hal ini wajar; catat angka dari notebook Anda sendiri.
 
 ## Dataset
 
