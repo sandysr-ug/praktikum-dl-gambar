@@ -1,6 +1,6 @@
 # Praktikum Deep Learning untuk Data Gambar: Klasifikasi dengan CNN
 
-Notebook praktikum **Implementasi AI, Pertemuan 13**. *Convolutional Neural Network* (CNN) mengenali angka 0–9 dari gambar tulisan tangan MNIST berukuran 28 × 28 piksel, lalu dibandingkan dengan k-NN dari Pertemuan 12 pada data yang sama. Percobaan awal sengaja menghasilkan akurasi yang kurang bagus, lalu Anda memperbaikinya melalui tiga eksperimen. Eksperimen terakhir memakai Fashion-MNIST.
+Notebook praktikum **Implementasi AI, Pertemuan 13**. *Convolutional Neural Network* (CNN) mengenali angka 0–9 dari gambar tulisan tangan MNIST berukuran 28 × 28 piksel, lalu dibandingkan dengan k-NN dari Pertemuan 12 pada data yang sama. Percobaan awal sengaja menghasilkan akurasi yang kurang bagus, lalu Anda memperbaikinya melalui tiga eksperimen.
 
 ## Isi Repo
 
@@ -25,10 +25,9 @@ Notebook praktikum **Implementasi AI, Pertemuan 13**. *Convolutional Neural Netw
 
 ## Dataset
 
-- **MNIST**: 70.000 gambar angka tulisan tangan 28 × 28 piksel (60.000 latih, 10.000 uji), 10 kelas.
-- **Fashion-MNIST** (Zalando Research): 70.000 gambar pakaian 28 × 28 piksel dengan pembagian yang sama, 10 kelas.
+**MNIST**: 70.000 gambar angka tulisan tangan 28 × 28 piksel (60.000 latih, 10.000 uji), 10 kelas.
 
-Keduanya dimuat lewat `tensorflow.keras.datasets` dan diunduh otomatis saat notebook dijalankan. Tidak perlu mengunggah file.
+Dataset dimuat lewat `tensorflow.keras.datasets` dan diunduh otomatis saat notebook dijalankan. Tidak perlu mengunggah file.
 
 ## Kebutuhan
 
